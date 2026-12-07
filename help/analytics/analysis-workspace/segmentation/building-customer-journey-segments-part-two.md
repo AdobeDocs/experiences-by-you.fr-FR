@@ -5,7 +5,7 @@ feature-set: Analytics
 feature: Segmentation
 role: User
 level: Experienced
-last-substantial-update: 2023-07-21T00:00:00Z
+last-substantial-update: 2023-07-21
 jira: KT-13476
 thumbnail: KT-13476.jpeg
 exl-id: 369c526d-8664-4771-81b6-24c9f50bc37e
@@ -13,9 +13,7 @@ source-git-commit: 058d26bd99ab060df3633fb32f1232f534881ca4
 workflow-type: tm+mt
 source-wordcount: '1998'
 ht-degree: 0%
-
 ---
-
 # Création de segments de parcours client - deuxième partie
 
 Dans la deuxième partie, découvrez comment créer des segments d’intention de visite d’achat et de rétention pour comprendre le parcours d’achat des clients et clientes et personnaliser le contenu. Grâce à des signaux tels que les clics ou les connexions « Réservez maintenant », nous identifions l&#39;intention d&#39;achat et de conservation pour une analyse efficace et un marketing ciblé.
@@ -60,7 +58,7 @@ On peut considérer cela comme quelque chose comme une épicerie. Si quelqu&#39;
 
 Je suggère d’utiliser les pages visitées ou d’autres signaux explicites d’intention d’achat et d’éviter d’autres signaux moins directs pour identifier l’intention d’achat. Par exemple, je n’utiliserais pas le nombre de sessions ou le nombre de pages dans une session ou un élément similaire. Ces signaux indirects indiquent la contrepartie, et non l’intention d’achat. N’oubliez pas que l’objectif de ce segment est de déduire l’intention du visiteur pour la visite, et non sa propension.
 
-### Utilisation de [!DNL Analytics] Workspace pour identifier les signaux de intention d’achat
+### Utilisation de [!DNL Analytics] Workspace pour identifier les signaux de intention d&#39;achat
 
 Le rapport sur les abandons est très utile pour identifier un bon signal qui indique l’intention d’achat. Cherchez un endroit qui indique logiquement l&#39;intention. Vous pouvez confirmer que l’étape indique l’intention lorsque vous constatez un abandon notable allant à cette étape, souvent suivi d’un abandon moins important pour l’étape immédiatement après.
 
@@ -108,7 +106,7 @@ Je dois noter que « Rétention » est un nom un peu bizarre pour cette intentio
 
 ### Utilisation de [!DNL Analytics] Workspace pour identifier les signaux d’intention de rétention
 
-Là encore, [!DNL Analytics] Workspace nous aide à identifier l’intention de rétention. Vous pouvez utiliser les dimensions de pages, de section de site ou de segment personnalisé pour classer vos pages. Recherchez les pages avec des taux de conversion d’achat faibles. Dans notre cas, nous constatons que les pages Enregistrement en ligne et Excursion à terre (Shorex) ont des taux de conversion relativement plus faibles que les autres pages qui sont plus logiquement associées aux achats et aux achats.
+Encore une fois, [!DNL Analytics] Workspace nous aide à identifier l’intention de rétention. Vous pouvez utiliser les dimensions de pages, de section de site ou de segment personnalisé pour classer vos pages. Recherchez les pages avec des taux de conversion d’achat faibles. Dans notre cas, nous constatons que les pages Enregistrement en ligne et Excursion à terre (Shorex) ont des taux de conversion relativement plus faibles que les autres pages qui sont plus logiquement associées aux achats et aux achats.
 
 ![Image 6](assets/Image-6.png)
 
@@ -142,8 +140,8 @@ Une fois de plus, examinez votre Workspace de qualité des données sur les inte
 
 Ce document a été rédigé par :
 
-![Aaron Fossum &#x200B;](assets/aaron-headshot.png)
+![Aaron Fossum](assets/aaron-headshot.png)
 
-**Aaron Fossum**, directeur, [!DNL Analytics] numérique
+**Aaron Fossum**, Directeur, Numérique [!DNL Analytics]
 
 [!DNL Adobe Analytics] Champion
