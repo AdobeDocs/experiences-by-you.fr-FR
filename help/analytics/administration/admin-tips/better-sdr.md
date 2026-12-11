@@ -33,9 +33,9 @@ ht-degree: 0%
 ---
 # Créer une culture de données et une meilleure référence en matière de conception de solutions
 
-_Révolutionnez votre stratégie de données et permettez à votre équipe de créer un document de référence de conception de solution (SDR) solide. Éliminer les lacunes en matière de mesure et favoriser une culture de données collaborative au moyen de méthodologies étape par étape._
+_Révolutionnez votre stratégie de données et permettez à votre équipe de créer un document de conception de solution (SDR) solide. Éliminer les écarts de mesure et favoriser une culture de données collaborative grâce à des méthodologies étape par étape._
 
-C&#39;est enfin l&#39;heure. Vous avez mis en place un solide RDS. Une SDR est le guide que vous utilisez pour implémenter vos mesures et dimensions. Vous avez défini leur nom, quand ils se déclenchent, et vos développeurs l&#39;adorent. Vous avez suivi tout le processus de déploiement, rédigé les critères d’acceptation, examiné vos sprints, les avez testés, et c’est fait ! Votre instance de [!DNL Adobe Analytics] doit faire en sorte que les équipes marketing et produit se réjouissent en explorant les données, obtiennent de nouvelles révélations sur vos clients et trouvent tous les domaines de succès et, enfin, les domaines de moins bon succès. Mais vous n&#39;entendez pas les éloges que vous attendiez.
+C&#39;est enfin l&#39;heure. Vous avez mis en place un solide RDS. Une SDR est le guide que vous utilisez pour implémenter vos mesures et dimensions. Vous avez défini leur nom, quand ils se déclenchent, et vos développeurs l&#39;adorent. Vous avez suivi tout le processus de déploiement, rédigé les critères d’acceptation, examiné vos sprints, les avez testés, et c’est fait ! Votre instance de [!DNL Adobe Analytics] doit faire en sorte que les équipes marketing et produit se réjouissent en fouillant dans les données, en obtenant de nouvelles révélations sur vos clients et en trouvant tous les domaines de succès et, enfin, les domaines de moins bon succès. Mais vous n&#39;entendez pas les éloges que vous attendiez.
 
 Une équipe vous adresse des plaintes telles que :
 
@@ -47,13 +47,13 @@ Une équipe vous adresse des plaintes telles que :
 
 Mais c&#39;est l&#39;autre équipe qui est encore plus préoccupante. D&#39;eux, vous n&#39;entendez rien du tout. Pire encore, vous voyez des graphiques qui proviennent clairement de votre ancienne solution d’analyse (celle qui n’est plus gérée et qui, chaque jour, s’enfonce davantage dans un marais de décrépitude et de données corrompues). Un sentiment d&#39;appréhension vous emplit lorsque vous réfléchissez aux décisions qui pourraient être prises avec ce gâchis original.
 
-_Que s’est-il passé ?_
+_Que s&#39;est-il passé ?_
 
-_Pourquoi y a-t-il des lacunes dans la mesure ?_
+_Pourquoi y a-t-il des écarts de mesure ?_
 
-_Pourquoi les membres de votre équipe n’adoptent-ils pas cela ?_
+_Pourquoi les membres de votre équipe n&#39;approuvent-ils pas cela ?_
 
-Je vais commencer par vous laisser un peu tranquille. Il y aura _toujours_ une certaine révision. Si votre site ou votre application est suffisamment complexe pour nécessiter une solution d’analyse d’entreprise, il est certain que vous allez passer à côté de quelque chose. Mais dans ce cas-ci, vous n&#39;avez pas manqué assez d&#39;explications pour expliquer les écarts de mesure que je décris.
+Je vais commencer par vous laisser un peu tranquille. _Toujours_ va faire l&#39;objet d&#39;une révision. Si votre site ou votre application est suffisamment complexe pour nécessiter une solution d’analyse d’entreprise, il est certain que vous allez passer à côté de quelque chose. Mais dans ce cas-ci, vous n&#39;avez pas manqué assez d&#39;explications pour expliquer les écarts de mesure que je décris.
 
 Ce qui a mal tourné est beaucoup plus difficile à mettre dans une feuille de calcul. Essentiellement, vous avez manqué votre première chance de créer une culture de données collaborative pendant que vous élaboriez votre SDR.
 
@@ -78,13 +78,13 @@ _En savoir plus sur la conférence de mesure. Utilisez une carte funnel pour vis
 1. Avec les concepteurs et les chefs de produit, passez en revue chaque étape et discutez de ce que chacun considère comme le succès dans ce funnel. Est-ce le taux de conversion ? Choisit-elle une voie en particulier ? Utilise-t-il certaines fonctionnalités ?
 1. Posez des questions sur les mesures et dimensions nécessaires pour comprendre les performances de funnel à chaque étape du funnel et de manière globale.
 1. Au-dessus de chaque étape du funnel, ajoutez les mesures et dimensions qui sont mesurées à cette étape, y compris les mesures calculées.
-1. Au début de chaque funnel, écrivez les rapports qui se trouvent dans le tableau de bord que le chef de produit peut utiliser pour effectuer le suivi des performances. Ces rapports incluent un [rapport sur les abandons](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/fallout/fallout-flow), [mois en cours](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/components/calendar-date-ranges/custom-date-ranges), [taux de conversion en tendance](https://experienceleague.adobe.com/fr/docs/analytics/analyze/analysis-workspace/visualizations/line) et tout élément plus spécifique à ce funnel.
+1. Au début de chaque funnel, écrivez les rapports qui se trouvent dans le tableau de bord que le chef de produit peut utiliser pour effectuer le suivi des performances. Ces rapports incluent un [rapport sur les abandons](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/visualizations/fallout/fallout-flow), un [rapport sur le mois en cours](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/components/calendar-date-ranges/custom-date-ranges), un [rapport sur la tendance](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/visualizations/line) et tout rapport plus spécifique à ce funnel.
 1. Ajoutez les nouvelles mesures et dimensions que vous avez découvertes à la SDR et envoyez-les aux parties prenantes pour une deuxième révision.
 
 ### Les tableaux de bord de prévisualisation
 
 1. À l’aide de la carte funnel comme guide, créez des tableaux de bord de maquette.
-1. Il doit y avoir une vue d’ensemble, telle qu’un [&#x200B; Tableau de bord du résumé exécutif](driving-success-with-executive-summary-dashboards.md) et des tableaux de bord pour chacun des entonnoirs.
+1. Il doit y avoir une vue d’ensemble, telle qu’un [tableau de bord de résumé exécutif](driving-success-with-executive-summary-dashboards.md), et des tableaux de bord pour chacun des entonnoirs.
 1. Il y aura également des options plus spécifiques à votre site ou application, telles que les performances du produit ou les performances du contenu.
 1. Distribuez-les aux parties prenantes concernées et obtenez des commentaires sur la conception.
 1. Effectuez les mises à jour demandées et, si de nouvelles mesures ou dimensions sont nécessaires, ajoutez-les à votre SDR.
@@ -98,13 +98,13 @@ _En savoir plus sur la conférence de mesure. Utilisez une carte funnel pour vis
 
 ## Le pourquoi
 
-_Découvrez les exigences de la collecte de données, la création d’une culture de données, l’éveil d’une réflexion approfondie sur les données, la création d’un sentiment d’appartenance à l’égard des données et la simplification des données._
+_Découvrez les exigences en matière de collecte de données, la création d’une culture de données, la réflexion approfondie sur les données, la création d’un sentiment d’appartenance à l’égard des données et la simplification des données._
 
 ### Rassembler les exigences
 
 La collecte des exigences est évidente, mais il existe plusieurs façons efficaces de le faire. J&#39;ai eu recours à des entrevues individuelles, à des questionnaires et à des examens de rapports existants. Ces stratégies fonctionnent, mais pas aussi bien que les méthodes que je viens de décrire. Cependant, je ne pense pas que la différence entre les méthodes de collecte des exigences soit importante. La méthode que j&#39;ai décrite vous conduit à 95 % du chemin, et ces autres méthodes vous conduisent à 90 % du chemin.
 
-Alors, quel est le _pourquoi_ ?
+Alors, qu&#39;est-ce que le _pourquoi_ ?
 
 ### Créer une culture de données
 
@@ -116,19 +116,19 @@ Dans ce processus, vous :
 
 ### Susciter une réflexion approfondie sur les données
 
-Pour de nombreuses personnes au sein de votre entreprise, les données sont une chose qu’elles consomment. Ils l&#39;utilisent. Ils l&#39;analysent. Ils n&#39;y pensent pas sérieusement. Certaines personnes ont hérité de rapports et de processus de leurs prédécesseurs, mais ne les ont pas modifiés par souci de continuité. Peut-être que ces gens n&#39;ont jamais eu besoin de penser au _pourquoi_ des données.
+Pour de nombreuses personnes au sein de votre entreprise, les données sont une chose qu’elles consomment. Ils l&#39;utilisent. Ils l&#39;analysent. Ils n&#39;y pensent pas sérieusement. Certaines personnes ont hérité de rapports et de processus de leurs prédécesseurs, mais ne les ont pas modifiés par souci de continuité. Ces personnes n’ont peut-être jamais eu besoin de réfléchir au _pourquoi_ des données.
 
-Ce processus leur donne l&#39;occasion de vraiment _comprendre_ les données. Poser des questions comme : Qu’est-ce que le succès ? Comment le sauriez-vous si vous réussissiez ? Comment sauriez-vous quoi changer si vous n&#39;aviez pas réussi ? Ces questions doivent être résolues au début de la création de chaque site, application et produit, mais bien trop souvent, elles ne le sont pas. En posant ces questions, vous aidez une personne à mieux comprendre non seulement les données, mais également leur produit.
+Ce processus leur donne l’occasion de _comprendre_ les données. Poser des questions comme : Qu’est-ce que le succès ? Comment le sauriez-vous si vous réussissiez ? Comment sauriez-vous quoi changer si vous n&#39;aviez pas réussi ? Ces questions doivent être résolues au début de la création de chaque site, application et produit, mais bien trop souvent, elles ne le sont pas. En posant ces questions, vous aidez une personne à mieux comprendre non seulement les données, mais également leur produit.
 
 ### Créer un sentiment d’appropriation des données
 
 Un sentiment d&#39;appartenance n&#39;est pas quelque chose qu&#39;une personne acquiert facilement. On ne le trouve pas dans la réunion de trente minutes à laquelle les participants ont assisté il y a trois mois. Cela ne crée pas un questionnaire ennuyeux auquel ils répondent trop rapidement en raison d&#39;autres problèmes de travail urgents tels que les démonstrations et les dates de publication du sprint.
 
-L&#39;appropriation est le produit de la réflexion profonde d&#39;une personne et de son travail avec vous et vos collègues. C&#39;est ce qu&#39;ils ont examiné à plusieurs reprises, pour lequel ils ont fourni une rétroaction continue, et ce qu&#39;ils ont approuvé après que cette rétroaction a été intégrée. C&#39;est à eux ! C&#39;est grâce à eux que c&#39;est utile. Ce sont _leurs données_ et c&#39;est ce processus qui les a rendues les leurs.
+L&#39;appropriation est le produit de la réflexion profonde d&#39;une personne et de son travail avec vous et vos collègues. C&#39;est ce qu&#39;ils ont examiné à plusieurs reprises, pour lequel ils ont fourni une rétroaction continue, et ce qu&#39;ils ont approuvé après que cette rétroaction a été intégrée. C&#39;est à eux ! C&#39;est grâce à eux que c&#39;est utile. Ce sont _leurs_ données et c’est ce processus qui les a rendues les leurs.
 
 ### Simplifier les données
 
-Vous leur avez également montré comment ils utiliseront le processus et à quoi il ressemblera dans les [tableaux de bord de prévisualisation](#the-preview-dashboards). Toute nouvelle solution est _difficile_. Il y a tant à apprendre, et étant donné l&#39;énorme personnalisation de [!DNL Adobe Analytics], la courbe d&#39;apprentissage peut être abrupte. Vous en avez retiré 80 %. Avant même que la première ligne de code ait été écrite, vos parties prenantes savent à quoi ressembleront leurs tableaux de bord. Ils sauront les lire et en tirer un sens. Ils sauront à quoi ressemble littéralement le succès, car ils vous ont dit quels indicateurs et dimensions définissent le succès. Et vous leur avez dit comment ce succès sera visualisé pour eux. La diffusion des tableaux de bord réels est un rafraîchissement, pas une nouvelle tâche d&#39;apprentissage effrayante.
+Vous leur avez également montré comment ils utiliseront le processus et à quoi il ressemblera dans les [tableaux de bord de prévisualisation](#the-preview-dashboards). Toute nouvelle solution est _hard_. Il y a tant à apprendre, et compte tenu de l&#39;incroyable personnalisation de [!DNL Adobe Analytics], la courbe d&#39;apprentissage peut être abrupte. Vous en avez retiré 80 %. Avant même que la première ligne de code ait été écrite, vos parties prenantes savent à quoi ressembleront leurs tableaux de bord. Ils sauront les lire et en tirer un sens. Ils sauront à quoi ressemble littéralement le succès, car ils vous ont dit quels indicateurs et dimensions définissent le succès. Et vous leur avez dit comment ce succès sera visualisé pour eux. La diffusion des tableaux de bord réels est un rafraîchissement, pas une nouvelle tâche d&#39;apprentissage effrayante.
 
 Ce n&#39;est pas nécessairement la façon la plus rapide de rassembler un document SDR. C&#39;est beaucoup de travail et cela exige beaucoup de coordination des horaires, d&#39;autant plus qu&#39;il est vital que vous ayez des cadres dans la combinaison. En fin de compte, une solution d’analyse d’entreprise représente un investissement considérable en temps et en argent. Vous devez donc vous assurer que l’adoption et la satisfaction sont élevées. Cette méthode fait beaucoup pour que cela se produise.
 

@@ -36,15 +36,15 @@ En haut de chaque panneau, vous pouvez cliquer sur l’icône de segment rapide 
 
 Lorsque vous effectuez une analyse exploratoire et que vous souhaitez tester différents types de segments pour voir comment différents groupes de clients ou clientes réagissent ou comment différentes catégories se comportent, utilisez les segments rapides, car leur création est beaucoup plus rapide que les segments complets. En outre, ces segments ne sont disponibles que dans le projet dans lequel ils ont été créés. Ainsi, s’il s’avère que ne fournit pas les résultats souhaités, vous n’avez pas à vous soucier de supprimer le segment enregistré de la liste principale. Si, après avoir testé les segments, vous réalisez qu’ils seront utiles dans d’autres projets, vous pouvez toujours cliquer sur le bouton « Ouvrir le créateur » pour ouvrir le segment dans le créateur de segments complet et l’enregistrer en tant que segment standard. Cependant, une fois cette opération effectuée, vous ne pourrez plus la modifier dans le créateur de segments rapides.
 
-![Segment rapide](assets/quick-segement.png)
+![Segment Rapide](assets/quick-segement.png)
 
 ## Créateur de segments
 
 Pour accéder au créateur de segments, cliquez sur le symbole + situé au-dessus de la liste des segments dans le menu Composants, situé à gauche, ou cliquez sur la liste déroulante Composants et sélectionnez « Créer un segment... ». Contrairement aux segments rapides, toutes les options sont disponibles. Pour ajouter plusieurs conditions, vous pouvez créer des segments séquentiels à l’aide de l’opérateur « then ». Les segments séquentiels vous permettent également d’utiliser le « groupe logique » comme niveau (au lieu de l’accès, de la visite ou du visiteur ou de la visiteuse). Le créateur de segments vous permet également d’ajouter une description aux segments, afin de renseigner sur la personne qui a créé le segment ou le type de données qu’il a été conçu pour filtrer. Vous pouvez aussi ajouter des « balises » au segment à des fins d’organisation. Ces deux opérations ne sont pas possibles dans le créateur de segments rapides.
 
-L’utilisation du créateur de segments est essentielle lorsque votre segment comportera plus de 3 conditions, si vous devez utiliser des conteneurs ou si vous souhaitez des segments séquentiels. Le créateur de segments complet dispose de beaucoup plus d’options pour créer des segments plus complexes, ce qui peut vous aider à ventiler différents types de clients, catégories, parcours de clients, etc. Une fois ces segments créés et enregistrés, ils sont ajoutés à la liste principale des segments. Ils peuvent alors être balisés, approuvés, partagés, utilisés dans plusieurs rapports et publiés sur Experience Cloud. La publication dans Experience Cloud vous permet d’utiliser le segment dans d’autres produits [!DNL Adobe], tels que dans [!DNL Adobe] Target pour le ciblage de personnalisation. Les segments créés dans le créateur de segments ne peuvent pas être modifiés dans le panneau des segments rapides. Vous devez ouvrir le créateur de segments pour y apporter des modifications. Heureusement, la prévisualisation à droite fournit une analyse plus détaillée du trafic généré par le segment au cours des 90 derniers jours. Il est donc plus facile de s’assurer que le segment contient ce que vous souhaitez avant de l’enregistrer.
+L’utilisation du créateur de segments est essentielle lorsque votre segment comportera plus de 3 conditions, si vous devez utiliser des conteneurs ou si vous souhaitez des segments séquentiels. Le créateur de segments complet dispose de beaucoup plus d’options pour créer des segments plus complexes, ce qui peut vous aider à ventiler différents types de clients, catégories, parcours de clients, etc. Une fois ces segments créés et enregistrés, ils sont ajoutés à la liste principale des segments. Ils peuvent alors être balisés, approuvés, partagés, utilisés dans plusieurs rapports et publiés sur Experience Cloud. La publication dans Experience Cloud vous permet d’utiliser le segment dans d’autres produits [!DNL Adobe], comme dans [!DNL Adobe] Target pour le ciblage de personnalisation. Les segments créés dans le créateur de segments ne peuvent pas être modifiés dans le panneau des segments rapides. Vous devez ouvrir le créateur de segments pour y apporter des modifications. Heureusement, la prévisualisation à droite fournit une analyse plus détaillée du trafic généré par le segment au cours des 90 derniers jours. Il est donc plus facile de s’assurer que le segment contient ce que vous souhaitez avant de l’enregistrer.
 
-![Créateur de segments](assets/segment-builder-quick.png)
+![Créateur De Segments](assets/segment-builder-quick.png)
 
 ## Cas d’utilisation
 
@@ -58,7 +58,7 @@ Dans l’ensemble, les segments rapides et le créateur de segments sont tous de
 
 Ce document a été rédigé par :
 
-![&#x200B; Mandy George &#x200B;](assets/mandy-george-2.png)
+![Mandy George](assets/mandy-george-2.png)
 
 **Mandy George**, analyste numérique III à Best Buy Canada
 
@@ -66,4 +66,4 @@ Adobe Analytics Champion
 
 ## Téléchargement
 
-[![Téléchargement De Segments Rapides](assets/quick-segments-download-small.jpg)] (Assets/ Adobe_Analytics_Segments_Vs_Segment_Builder_Reference_Guide.pdf)
+[![Téléchargement de segments rapides](assets/quick-segments-download-small.jpg)](assets/ Adobe_Analytics_Segments_Vs_Segment_Builder_Reference_Guide.pdf)
